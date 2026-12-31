@@ -1,0 +1,1 @@
+run: unzip -o NEXUS_AI_Android_v6.0_ULTRA_GitHubReady_FIXED.zip -x ".github/*"
